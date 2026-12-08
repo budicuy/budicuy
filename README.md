@@ -11,40 +11,6 @@
 <p align="center"><img src="https://komarev.com/ghpvc/?username=budicuy&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile Views" /></p>
 
 
-
-# Hi there 👋
-
-Saya adalah seorang **Fullstack Web Developer** yang berbasis di Banjarmasin. Saat ini, saya aktif menempuh pendidikan di **Teknik Informatika Politeknik Negeri Banjarmasin** sambil membangun karier sebagai **Freelancer**. Saya sangat mendalami ekosistem **Laravel** dan **Next.js** untuk menciptakan solusi digital yang fungsional, estetik, dan skalabel.
-
-
-### 💻 Pengalaman Proyek & Industri
-
-Saya memiliki pengalaman membangun sistem informasi kompleks untuk skala perusahaan besar hingga organisasi, di antaranya:
-
-* **Company Profile PT. Difa Mahakarya** – Website Profile Produk, Jasa dan Identitas Perusahaan PT. Difa Mahakarya.
-* **SIP Tarjun & Stagen** – Sistem manajemen penumpang transportasi di Kota Baru.
-* **Marganasana Car Rental** – Sistem booking armada rental mobil di Banjarmasin.
-* **Website Organisasi mahasiswa KSR PMI Unit Poliban**.
-* **SIPO - Sistem Informasi Poliklinik PT. Indofood Sukses Makmur Tbk.**
-* **SAPA - Satpam Patroli : Berbasis Website Tracking GPS Location. Pada PT. Indofood Sukses Makmur Tbk.**
-* **SICUAN : Sistem Informasi Berbasis web Manajamen data sampah Produk PT. Indofood Sukses Makmur Tbk.**
-
-### 🏛️ Kepemimpinan & Organisasi
-Bagi saya, teknologi harus diimbangi dengan kemampuan manajerial yang baik:
-* **Ketua Umum** - Komunitas Itech Poliban
-* **Menteri Komunikasi dan Informasi** - BEM Politeknik Negeri Banjarmasin
-* **Divisi Humas** - KSR PMI Unit Poliban
-
-### 🎓 Pendidikan & Pelatihan
-Saya terus memperbarui ilmu melalui berbagai platform terak
-* IdCamp
-* Dicoding.com
-* FreeCodeCamp
-* Digital Talent Scholarship
-* Telkom DigiUp
-* Google Cloud Arcade
-* Microsoft Learn
-
 <p align="center">
   <h1 align="center">
 🛠️ Tech Stack & Tools</h1>
