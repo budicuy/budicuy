@@ -1,8 +1,8 @@
+<p align="center"><img src="https://komarev.com/ghpvc/?username=budicuy&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile Views" /></p>
+
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=budicuy&theme=radical" alt="profile" />
 </p>
-
-<p align="center"><img src="https://komarev.com/ghpvc/?username=budicuy&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile Views" /></p>
 
 <p align="center">
   <a href="https://github.com/budicuy">
